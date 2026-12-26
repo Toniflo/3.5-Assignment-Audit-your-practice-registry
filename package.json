@@ -1,0 +1,22 @@
+{
+  "name": "audit-practice-registry-3-5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ITLBT801 Assignment 3.5 - Security audit of PharmacyBatchRegistry",
+  "scripts": {
+    "lint:before": "solhint contracts/PharmacyBatchRegistry.sol",
+    "lint:after": "solhint contracts/PharmacyBatchRegistryAudited.sol",
+    "test": "hardhat test"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "chai": "^4.5.0",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.17",
+    "solhint": "^5.0.3"
+  }
+}
